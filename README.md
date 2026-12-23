@@ -1,51 +1,72 @@
 <div align="center">
-  
-  <h1>⚡ System Online: Welcome to the Domain of Klim</h1>
-  <p><b>IT-Administrator | Unix Specialist | Automation Enthusiast</b></p>
-  
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2EBA6E&center=true&vCenter=true&width=500&lines=%3E_whoami;%3E_System+Administrator;%3E_Unix+Expert;%3E_Automation+Lover" alt="Typing SVG" />
 
-  <br><br>
+  <a href="https://klim-hh.de">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=1000&color=FF6200&center=true&vCenter=true&width=550&lines=%3E_+whoami;%3E_+Klim+%E2%80%94+System+Administrator;%3E_+Linux+%7C+Networking+%7C+Automation;%3E_+Self-Hosting+%26+Open+Source" alt="Typing SVG" />
+  </a>
+
+  <h1>⚡ System Online · Klim</h1>
+  <p><b>IT-Infrastruktur · Linux & Networking · Automatisierung</b></p>
 
   <p>
-    Moin! Ich bin <b>Legopuck</b>, ein kompromissloser IT-Administrator. Meine Welt besteht aus Servern, Netzwerken und Automatisierung. Wo andere auf grafische Benutzeroberflächen klicken, schreibe ich ein Shell-Skript. Wenn Systeme reibungslos laufen und Netzwerke sicher sind, habe ich meinen Job gemacht. 
+    <a href="https://klim-hh.de">
+      <img src="https://img.shields.io/badge/Website-klim--hh.de-FF6200?style=for-the-badge&labelColor=161B22" alt="Website" />
+    </a>
+    <a href="https://github.com/klim-hh">
+      <img src="https://img.shields.io/badge/GitHub-@klim--hh-161B22?style=for-the-badge&logo=github&logoColor=FF6200" alt="GitHub" />
+    </a>
+  </p>
+
+  <br>
+
+  <p>
+    Moin! Ich bin <b>Klim</b>. Meine Welt besteht aus Linux-Systemen, Netzwerken, Self-Hosting und Automatisierung.<br>
+    Wo andere sich durch endlose Menüs klicken, baue ich ein Skript oder einen Container.<br>
+    Wenn Systeme sauber laufen, Services erreichbar sind und die Infrastruktur steht, passt der Setup.
   </p>
 
 </div>
 
 <br>
+
+---
 
 <h2 align="center">🛠️ Tech Stack & Arsenal</h2>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=linux,debian,ubuntu,redhat,bash,docker,nginx,git,github" alt="Skills" />
+  <img src="https://skillicons.dev/icons?i=linux,debian,fedora,bash,docker,nginx,cloudflare,git,github,flutter,tauri,vscode&theme=dark" alt="Tech Stack" />
   <br><br>
   <p>
-    <b>Core CLI Tools:</b><br>
-    <kbd>tmux</kbd> | <kbd>ssh</kbd> | <kbd>grep</kbd> | <kbd>awk</kbd> | <kbd>sed</kbd> | <kbd>cron</kbd> | <kbd>iptables</kbd>
+    <b>Core CLI & Infra Tools</b><br><br>
+    <kbd>ssh</kbd> · <kbd>tmux</kbd> · <kbd>systemd</kbd> · <kbd>iptables</kbd> · <kbd>wireguard</kbd> · <kbd>grep</kbd> · <kbd>awk</kbd> · <kbd>sed</kbd> · <kbd>cron</kbd>
   </p>
 </div>
 
 <br>
 
+---
+
 <h2 align="center">⚙️ System Status</h2>
 
 <div align="center">
-  <details>
-    <summary><b>🟢 Aktuelle Prozesse & Fokus (Klicken zum Ausklappen)</b></summary>
+  <details open>
+    <summary><b>🟠 Aktuelle Prozesse & Fokus</b></summary>
     <br>
     <table align="center">
       <tr>
-        <td>🔧 <b>Wartung</b></td>
-        <td>Optimiere kontinuierlich IT-Infrastrukturen auf maximale Effizienz und Ausfallsicherheit.</td>
+        <td><b>🖥️ Infrastruktur</b></td>
+        <td>Aufbau & Betrieb von Linux-Servern, Virtualisierung (Proxmox) und selbst gehosteten Services.</td>
       </tr>
       <tr>
-        <td>🤖 <b>Automatisierung</b></td>
-        <td>Lasse Skripte die langweilige Arbeit erledigen, um Zeit für komplexe Probleme zu haben.</td>
+        <td><b>🌐 Netzwerk</b></td>
+        <td>Firewalls, Mesh-VPNs, Reverse Proxies und sauberes Routing ohne unnötigen Ballast.</td>
       </tr>
       <tr>
-        <td>🧠 <b>Forschung</b></td>
-        <td>Vertiefe mein Wissen in fortgeschrittenen Unix-Konzepten und moderner Systemarchitektur.</td>
+        <td><b>🤖 Automatisierung</b></td>
+        <td>Wiederkehrende Workflows per Shell-Skript, Container und CI/CD konsequent automatisieren.</td>
+      </tr>
+      <tr>
+        <td><b>🔧 Entwicklung</b></td>
+        <td>Eigene Tools, Web-Apps und Cross-Platform-Clients rund um Medien, Server & Smart Home.</td>
       </tr>
     </table>
   </details>
@@ -53,19 +74,21 @@
 
 <br>
 
-<h2 align="center">📊 Telemetry & Connect</h2>
+---
+
+<h2 align="center">📊 Telemetry</h2>
 
 <div align="center">
   <table>
     <tr>
       <td align="center">
-        <a href="https://github.com/LegoPuck-orginal">
-          <img src="https://github-readme-stats.vercel.app/api?username=LegoPuck-orginal&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
+        <a href="https://github.com/klim-hh">
+          <img src="https://github-readme-stats.vercel.app/api?username=klim-hh&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF6200&icon_color=FF6200&text_color=C9D1D9" alt="GitHub Stats" />
         </a>
       </td>
       <td align="center">
-        <a href="https://github.com/LegoPuck-orginal">
-          <img src="https://github-readme-streak-stats.herokuapp.com/?user=LegoPuck-orginal&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+        <a href="https://github.com/klim-hh">
+          <img src="https://github-readme-streak-stats.herokuapp.com/?user=klim-hh&hide_border=true&background=0D1117&ring=FF6200&fire=FF6200&currStreakLabel=FF6200&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=C9D1D9&dates=8B949E&stroke=21262D" alt="GitHub Streak" />
         </a>
       </td>
     </tr>
@@ -79,5 +102,5 @@
 <div align="center">
   <i>"Unix is simple. It just takes a genius to understand its simplicity." – Dennis Ritchie</i>
   <br><br>
-  <b>[ Root Access Granted ]</b>
+  <code>[ root@klim-hh:~# ]</code> · <a href="https://klim-hh.de"><b>klim-hh.de</b></a>
 </div>
