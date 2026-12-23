@@ -1,6 +1,6 @@
 <div align="center">
   
-  <h1>⚡ System Online: Welcome to the Domain of Legopuck</h1>
+  <h1>⚡ System Online: Welcome to the Domain of Klim</h1>
   <p><b>IT-Administrator | Unix Specialist | Automation Enthusiast</b></p>
   
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2EBA6E&center=true&vCenter=true&width=500&lines=%3E_whoami;%3E_System+Administrator;%3E_Unix+Expert;%3E_Automation+Lover" alt="Typing SVG" />
